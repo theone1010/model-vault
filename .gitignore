@@ -1,0 +1,5 @@
+manifest.tsv
+mac/upstate
+*.state
+staging/
+progress.log

@@ -1,0 +1,5 @@
+# mode	repo	file	bytes
+# keep    = download to LM Studio's model folder AND copy to Drive (models you use daily)
+# archive = download, copy to Drive, then delete the local copy
+keep	culturerevolt/gemma-4-12b-heretic-abliterated-GGUF	gemma-4-12b-heretic-Q4_K_M.gguf	7381382496
+archive	mradermacher/Ornith-1.5-9B-uncensored-GGUF	Ornith-1.5-9B-uncensored.Q4_K_M.gguf	5629109408
